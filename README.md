@@ -22,7 +22,7 @@
 ## 🌐 Connect With Me
 
 <p align="center">
-  <a href="https://linkedin.com/in/Dhruvraj-ajani">
+  <a href="[https://linkedin.com/in/Dhruvraj-ajani](https://www.linkedin.com/in/dhruvraj-ajani-605b24304/)">
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
   </a>
   <a href="mailto:ajanidhruvraj@gmail.com">
@@ -75,26 +75,10 @@
 
 ---
 
-## 🏆 Achievements
-
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=dhruvrajajani&theme=radical&no-frame=true&no-bg=true&margin-w=4"/>
-</p>
-
----
-
 ## 🧠 Random Dev Quote
 
 <p align="center">
   <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight"/>
-</p>
-
----
-
-## 🐍 Contribution Snake (Cool Animation)
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/platane/snk/output/github-contribution-grid-snake.svg" />
 </p>
 
 ---
